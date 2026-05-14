@@ -1,0 +1,58 @@
+export const orchids = [
+  {
+    id: 1,
+    name: "Orchis mascula",
+    image: "/banners/orchis-sureau.jpg",
+    color: "Purple",
+    origin: "Europe",
+  },
+  {
+    id: 2,
+    name: "Orchis militaris",
+    image: "/banners/orchis-sureau.jpg",
+    color: "Pink",
+    origin: "Asia",
+  },
+  {
+    id: 3,
+    name: "Orchis simia",
+    image: "/banners/orchis-sureau.jpg",
+    color: "White/Purple",
+    origin: "Mediterranean",
+  },
+  {
+    id: 4,
+    name: "Orchis purpurea",
+    image: "/banners/orchis-sureau.jpg",
+    color: "Dark Purple",
+    origin: "Europe",
+  },
+  {
+    id: 5,
+    name: "Orchis italica",
+    image: "/banners/orchis-sureau.jpg",
+    color: "Pink",
+    origin: "Italy",
+  },
+  {
+    id: 6,
+    name: "Orchis laxiflora",
+    image: "/banners/orchis-sureau.jpg",
+    color: "Red",
+    origin: "Mediterranean",
+  },
+  {
+    id: 7,
+    name: "Orchis coriophora",
+    image: "/banners/orchis-sureau.jpg",
+    color: "Green/Purple",
+    origin: "Europe",
+  },
+  {
+    id: 8,
+    name: "Orchis anthropo",
+    image: "/banners/orchis-sureau.jpg",
+    color: "Green/Purple",
+    origin: "Europe",
+  },
+];
